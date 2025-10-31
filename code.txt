@@ -1,2 +1,5 @@
 hello world
 xin chao le minh dung
+xin chao le thai minh khoi
+xin chao nguyen phan thanh liem
+xin chao pham huy khang
